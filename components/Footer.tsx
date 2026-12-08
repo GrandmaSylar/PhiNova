@@ -9,6 +9,7 @@ const PRODUCTS = [
   { href: "/products/invitro", label: "Invitro LIMS" },
   { href: "/products/cocm", label: "COCM" },
   { href: "/products/concord", label: "Concord SMS" },
+  { href: "/products/tours", label: "360° Virtual Tours" },
 ];
 
 const COMPANY = [
