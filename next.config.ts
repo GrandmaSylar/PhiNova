@@ -13,7 +13,7 @@ const securityHeaders = [
       "default-src 'self'",
       "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com",
       "style-src 'self' 'unsafe-inline'",
-      "img-src 'self' data: https://images.unsplash.com https://cdn.sanity.io",
+      "img-src 'self' data: blob: https://images.unsplash.com https://cdn.sanity.io", // blob: for the 360° tour viewer
       "media-src 'self' https://assets.mixkit.co https://cdn.sanity.io",
       "connect-src 'self' https://*.sanity.io https://www.google-analytics.com",
       "font-src 'self' https://fonts.gstatic.com",

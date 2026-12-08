@@ -14,6 +14,7 @@ import {
   ArrowRight,
   CheckCircle,
   ArrowUpRight,
+  Cube,
 } from "@phosphor-icons/react/dist/ssr";
 
 export const revalidate = 60;
@@ -145,6 +146,24 @@ export default async function HomePage() {
               />
             </Reveal>
           </div>
+
+          <Reveal delay={0.1} className="mt-5">
+            <Link
+              href="/products/tours"
+              className="glass glass-interactive group flex flex-col sm:flex-row sm:items-center justify-between gap-3 px-6 py-5"
+            >
+              <span className="flex items-center gap-3">
+                <Cube size={24} weight="duotone" className="text-steel shrink-0" />
+                <span>
+                  <span className="block text-sm font-semibold text-ink dark:text-canvas">Also from PhiNova: 360° virtual tours</span>
+                  <span className="block text-sm text-ink/60 dark:text-canvas/60">Let visitors walk your property before they arrive. Try a live demo.</span>
+                </span>
+              </span>
+              <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-steel-dark dark:text-steel group-hover:gap-3 transition-all duration-300 ease-[cubic-bezier(0.32,0.72,0,1)] shrink-0">
+                See the tours <ArrowRight size={14} weight="bold" />
+              </span>
+            </Link>
+          </Reveal>
         </div>
       </section>
 

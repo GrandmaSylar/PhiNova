@@ -1,0 +1,506 @@
+{
+  "tours": [
+    {
+      "id": "rooms",
+      "title": "Hostel and hotel rooms",
+      "summary": "A landing, a corridor and five room types, from a basic room to a twin with its own lounge.",
+      "firstScene": "corridor",
+      "scenes": [
+        {
+          "id": "corridor",
+          "title": "Corridor",
+          "panorama": "/tour-assets/panos/hotel-corridor.jpg",
+          "credit": "hotel-corridor",
+          "yaw": -40,
+          "hotSpots": [
+            {
+              "to": "hotel-room",
+              "yaw": -150,
+              "pitch": -3,
+              "text": "Hotel room"
+            },
+            {
+              "to": "residence-room",
+              "yaw": -55,
+              "pitch": -3,
+              "text": "Residence room"
+            },
+            {
+              "to": "landing",
+              "yaw": 150,
+              "pitch": -3,
+              "text": "Stair landing"
+            },
+            {
+              "to": "twin",
+              "yaw": 108,
+              "pitch": -3,
+              "text": "Twin room"
+            },
+            {
+              "to": "twin-lounge",
+              "yaw": -95,
+              "pitch": -3,
+              "text": "Twin room with lounge"
+            }
+          ]
+        },
+        {
+          "id": "landing",
+          "title": "Stair landing",
+          "panorama": "/tour-assets/panos/dormitory.jpg",
+          "credit": "dormitory",
+          "yaw": 0,
+          "hotSpots": [
+            {
+              "to": "corridor",
+              "yaw": 80,
+              "pitch": -3,
+              "text": "Corridor"
+            }
+          ]
+        },
+        {
+          "id": "hotel-room",
+          "title": "Hotel room",
+          "panorama": "/tour-assets/panos/hotel-room.jpg",
+          "credit": "hotel-room",
+          "yaw": 80,
+          "hotSpots": [
+            {
+              "to": "corridor",
+              "yaw": -125,
+              "pitch": -3,
+              "text": "Corridor"
+            }
+          ]
+        },
+        {
+          "id": "residence-room",
+          "title": "Residence room",
+          "panorama": "/tour-assets/panos/residence-room.jpg",
+          "credit": "residence-room",
+          "yaw": 30,
+          "hotSpots": [
+            {
+              "to": "corridor",
+              "yaw": -90,
+              "pitch": -3,
+              "text": "Corridor"
+            }
+          ]
+        },
+        {
+          "id": "twin",
+          "title": "Twin room",
+          "panorama": "/tour-assets/panos/cabin.jpg",
+          "credit": "cabin",
+          "yaw": 0,
+          "hotSpots": [
+            {
+              "to": "corridor",
+              "yaw": -60,
+              "pitch": -3,
+              "text": "Corridor"
+            }
+          ]
+        },
+        {
+          "id": "twin-lounge",
+          "title": "Twin room with lounge",
+          "panorama": "/tour-assets/panos/lythwood-room.jpg",
+          "credit": "lythwood-room",
+          "yaw": 20,
+          "hotSpots": [
+            {
+              "to": "corridor",
+              "yaw": -120,
+              "pitch": -3,
+              "text": "Corridor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suites",
+      "title": "Suites and lounges",
+      "summary": "An executive suite, a living room and a shared lounge for residents.",
+      "firstScene": "suite",
+      "scenes": [
+        {
+          "id": "suite",
+          "title": "Guest suite",
+          "panorama": "/tour-assets/panos/guest-suite.jpg",
+          "credit": "guest-suite",
+          "yaw": 0,
+          "hotSpots": [
+            {
+              "to": "living",
+              "yaw": 110,
+              "pitch": -3,
+              "text": "Living room"
+            },
+            {
+              "to": "lounge",
+              "yaw": -10,
+              "pitch": -3,
+              "text": "Common lounge"
+            }
+          ]
+        },
+        {
+          "id": "living",
+          "title": "Living room",
+          "panorama": "/tour-assets/panos/guesthouse-living.jpg",
+          "credit": "guesthouse-living",
+          "yaw": 20,
+          "hotSpots": [
+            {
+              "to": "suite",
+              "yaw": -130,
+              "pitch": -3,
+              "text": "Guest suite"
+            },
+            {
+              "to": "lounge",
+              "yaw": -55,
+              "pitch": -3,
+              "text": "Common lounge"
+            }
+          ]
+        },
+        {
+          "id": "lounge",
+          "title": "Common lounge",
+          "panorama": "/tour-assets/panos/reading-room.jpg",
+          "credit": "reading-room",
+          "yaw": 40,
+          "hotSpots": [
+            {
+              "to": "suite",
+              "yaw": -95,
+              "pitch": -3,
+              "text": "Guest suite"
+            },
+            {
+              "to": "living",
+              "yaw": -165,
+              "pitch": -3,
+              "text": "Living room"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lobbies",
+      "title": "Lobbies and reception",
+      "summary": "Arrival, check-in and the halls guests walk through first.",
+      "firstScene": "front-desk",
+      "scenes": [
+        {
+          "id": "front-desk",
+          "title": "Front desk",
+          "panorama": "/tour-assets/panos/front-desk.jpg",
+          "credit": "front-desk",
+          "yaw": 0,
+          "hotSpots": [
+            {
+              "to": "entrance",
+              "yaw": -175,
+              "pitch": -3,
+              "text": "Entrance"
+            },
+            {
+              "to": "hallway",
+              "yaw": -90,
+              "pitch": -3,
+              "text": "Residence hallway"
+            },
+            {
+              "to": "reception",
+              "yaw": 82,
+              "pitch": -3,
+              "text": "Residence reception"
+            },
+            {
+              "to": "lodge",
+              "yaw": 170,
+              "pitch": -3,
+              "text": "Lodge lobby"
+            }
+          ]
+        },
+        {
+          "id": "entrance",
+          "title": "Entrance",
+          "panorama": "/tour-assets/panos/hotel-entrance.jpg",
+          "credit": "hotel-entrance",
+          "yaw": -15,
+          "hotSpots": [
+            {
+              "to": "front-desk",
+              "yaw": -15,
+              "pitch": -3,
+              "text": "Front desk"
+            }
+          ]
+        },
+        {
+          "id": "lodge",
+          "title": "Lodge lobby",
+          "panorama": "/tour-assets/panos/lodge-lobby.jpg",
+          "credit": "lodge-lobby",
+          "yaw": 60,
+          "hotSpots": [
+            {
+              "to": "front-desk",
+              "yaw": 100,
+              "pitch": -3,
+              "text": "Front desk"
+            }
+          ]
+        },
+        {
+          "id": "reception",
+          "title": "Residence reception",
+          "panorama": "/tour-assets/panos/residence-reception.jpg",
+          "credit": "residence-reception",
+          "yaw": 0,
+          "hotSpots": [
+            {
+              "to": "front-desk",
+              "yaw": -160,
+              "pitch": -3,
+              "text": "Front desk"
+            },
+            {
+              "to": "hallway",
+              "yaw": 105,
+              "pitch": -3,
+              "text": "Residence hallway"
+            }
+          ]
+        },
+        {
+          "id": "hallway",
+          "title": "Residence hallway",
+          "panorama": "/tour-assets/panos/residence-hallway.jpg",
+          "credit": "residence-hallway",
+          "yaw": 0,
+          "hotSpots": [
+            {
+              "to": "front-desk",
+              "yaw": -110,
+              "pitch": -3,
+              "text": "Front desk"
+            },
+            {
+              "to": "reception",
+              "yaw": 85,
+              "pitch": -3,
+              "text": "Residence reception"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compound",
+      "title": "Compound and amenities",
+      "summary": "The courtyard, a rooftop terrace and a fitness room.",
+      "firstScene": "courtyard",
+      "scenes": [
+        {
+          "id": "courtyard",
+          "title": "Courtyard",
+          "panorama": "/tour-assets/panos/courtyard.jpg",
+          "credit": "courtyard",
+          "yaw": 0,
+          "hotSpots": [
+            {
+              "to": "fitness",
+              "yaw": -55,
+              "pitch": -3,
+              "text": "Fitness room"
+            },
+            {
+              "to": "rooftop",
+              "yaw": 65,
+              "pitch": -3,
+              "text": "Rooftop terrace"
+            }
+          ]
+        },
+        {
+          "id": "rooftop",
+          "title": "Rooftop terrace",
+          "panorama": "/tour-assets/panos/rooftop-balcony.jpg",
+          "credit": "rooftop-balcony",
+          "yaw": 90,
+          "hotSpots": [
+            {
+              "to": "courtyard",
+              "yaw": -75,
+              "pitch": -3,
+              "text": "Down to the courtyard"
+            }
+          ]
+        },
+        {
+          "id": "fitness",
+          "title": "Fitness room",
+          "panorama": "/tour-assets/panos/yoga-room.jpg",
+          "credit": "yoga-room",
+          "yaw": 30,
+          "hotSpots": [
+            {
+              "to": "courtyard",
+              "yaw": 115,
+              "pitch": -3,
+              "text": "Courtyard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "offices",
+      "title": "Offices and meeting rooms",
+      "summary": "A reception, a private office and two rooms for meetings and workshops.",
+      "firstScene": "office-reception",
+      "scenes": [
+        {
+          "id": "office-reception",
+          "title": "Reception",
+          "panorama": "/tour-assets/panos/front-desk.jpg",
+          "credit": "front-desk",
+          "yaw": 0,
+          "hotSpots": [
+            {
+              "to": "office",
+              "yaw": -90,
+              "pitch": -3,
+              "text": "Office"
+            },
+            {
+              "to": "meeting",
+              "yaw": 82,
+              "pitch": -3,
+              "text": "Meeting room"
+            },
+            {
+              "to": "conference",
+              "yaw": -175,
+              "pitch": -3,
+              "text": "Conference room"
+            }
+          ]
+        },
+        {
+          "id": "office",
+          "title": "Office",
+          "panorama": "/tour-assets/panos/office.jpg",
+          "credit": "office",
+          "yaw": -20,
+          "hotSpots": [
+            {
+              "to": "office-reception",
+              "yaw": -150,
+              "pitch": -3,
+              "text": "Reception"
+            },
+            {
+              "to": "meeting",
+              "yaw": 60,
+              "pitch": -3,
+              "text": "Meeting room"
+            }
+          ]
+        },
+        {
+          "id": "meeting",
+          "title": "Meeting room",
+          "panorama": "/tour-assets/panos/meeting-room.jpg",
+          "credit": "meeting-room",
+          "yaw": 0,
+          "hotSpots": [
+            {
+              "to": "office-reception",
+              "yaw": 100,
+              "pitch": -3,
+              "text": "Reception"
+            },
+            {
+              "to": "office",
+              "yaw": -150,
+              "pitch": -3,
+              "text": "Office"
+            }
+          ]
+        },
+        {
+          "id": "conference",
+          "title": "Conference room",
+          "panorama": "/tour-assets/panos/conference-room.jpg",
+          "credit": "conference-room",
+          "yaw": -20,
+          "hotSpots": [
+            {
+              "to": "office-reception",
+              "yaw": -85,
+              "pitch": -3,
+              "text": "Reception"
+            },
+            {
+              "to": "meeting",
+              "yaw": 108,
+              "pitch": -3,
+              "text": "Meeting room"
+            }
+          ]
+        }
+      ],
+      "cover": "conference"
+    },
+    {
+      "id": "home",
+      "title": "Home rooms",
+      "summary": "A bedroom and kitchen, as for a house or serviced apartment.",
+      "firstScene": "bedroom",
+      "scenes": [
+        {
+          "id": "bedroom",
+          "title": "Bedroom",
+          "panorama": "/tour-assets/panos/bedroom.jpg",
+          "credit": "bedroom",
+          "yaw": 0,
+          "hotSpots": [
+            {
+              "to": "kitchen",
+              "yaw": 95,
+              "pitch": -3,
+              "text": "Kitchen"
+            }
+          ]
+        },
+        {
+          "id": "kitchen",
+          "title": "Kitchen",
+          "panorama": "/tour-assets/panos/kitchen.jpg",
+          "credit": "kitchen",
+          "yaw": 0,
+          "hotSpots": [
+            {
+              "to": "bedroom",
+              "yaw": 63,
+              "pitch": -3,
+              "text": "Bedroom"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
