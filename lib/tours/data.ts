@@ -5,7 +5,8 @@
 import manifest from "@/content/tours/tours.json";
 import creditData from "@/content/tours/credits.json";
 
-export interface Hotspot { to: string; yaw: number; pitch?: number; text: string }
+/** A hotspot with `to` links to another scene; one without is an info pin (a label such as "Beach"). */
+export interface Hotspot { to?: string; yaw: number; pitch?: number; text: string }
 export interface Scene {
   id: string; title: string; panorama: string; credit?: string;
   yaw?: number; pitch?: number; hfov?: number; hotSpots?: Hotspot[];
@@ -25,7 +26,9 @@ export function pannellumScenes(t: Tour) {
       s.id,
       {
         type: "equirectangular", panorama: s.panorama, yaw: s.yaw ?? 0, pitch: s.pitch ?? 0, hfov: s.hfov ?? 100,
-        hotSpots: (s.hotSpots ?? []).map((h) => ({ type: "scene", sceneId: h.to, yaw: h.yaw, pitch: h.pitch ?? 0, text: h.text })),
+        hotSpots: (s.hotSpots ?? []).map((h) => (h.to
+          ? { type: "scene", sceneId: h.to, yaw: h.yaw, pitch: h.pitch ?? 0, text: h.text }
+          : { type: "info", yaw: h.yaw, pitch: h.pitch ?? 0, text: h.text })),
       },
     ])
   );

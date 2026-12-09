@@ -47,7 +47,7 @@ const PACKAGES = [
   { tier: "Starter", size: "Up to 8 scenes", use: "A single unit, a show apartment or a small guesthouse.", popular: false,
     features: ["One capture visit", "A link for every room", "One round of changes"] },
   { tier: "Property", size: "Up to 25 scenes", use: "A hostel, hotel or office floor, including common areas and grounds.", popular: true,
-    features: ["Everything in Starter", "Booking or contact button in the tour", "QR code for reception", "Embedded on your website"] },
+    features: ["Everything in Starter", "Drone and neighbourhood views", "Booking or contact button in the tour", "QR code for reception", "Embedded on your website"] },
   { tier: "Custom", size: "Multi-site or ongoing", use: "Several buildings, phased openings, or tours that change each season.", popular: false,
     features: ["Scheduled re-shoots", "Hosting and updates", "Floor plan on request"] },
 ];
@@ -55,6 +55,7 @@ const PACKAGES = [
 const FAQS = [
   { q: "Do visitors need an app or a VR headset?", a: "No. The tour opens in any modern browser on a phone, tablet or computer." },
   { q: "How long does it take?", a: "Capture is usually one visit. A tour of around 20 scenes is typically ready for review within a week of the shoot." },
+  { q: "Can you show the area around the property?", a: "Yes. We add 360° drone shots of the building and street-level views of the neighbourhood, linked together and labelled with nearby places such as the campus gate, shops and transport. Drone flights need Ghana Civil Aviation Authority approval, so we plan them into the shoot." },
   { q: "Can you use photos we already have?", a: "Only full 360° panoramas (2:1, from cameras such as Insta360 or Ricoh Theta). Ordinary photos cannot become a walk-through." },
   { q: "Where is the tour hosted?", a: "On your own website, or on ours if you prefer. The tour is plain files, so moving it later is straightforward." },
 ];

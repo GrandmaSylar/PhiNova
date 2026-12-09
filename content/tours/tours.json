@@ -366,6 +366,212 @@
       ]
     },
     {
+      "id": "area",
+      "title": "Drone and neighbourhood",
+      "summary": "Drone views from above, then street-level 360s of the area around: seafront, town square, park and gardens.",
+      "firstScene": "aerial-seafront",
+      "scenes": [
+        {
+          "id": "aerial-seafront",
+          "title": "Drone: over the seafront",
+          "panorama": "/tour-assets/panos/aerial-seafront.jpg",
+          "credit": "aerial-seafront",
+          "yaw": 0,
+          "pitch": -15,
+          "hotSpots": [
+            {
+              "to": "aerial-town",
+              "yaw": 0,
+              "pitch": -4,
+              "text": "Fly over the Old Town"
+            },
+            {
+              "to": "seafront",
+              "yaw": -45,
+              "pitch": -40,
+              "text": "Down to the promenade"
+            },
+            {
+              "to": "town-square",
+              "yaw": 25,
+              "pitch": -8,
+              "text": "Town Hall Square"
+            },
+            {
+              "to": "park",
+              "yaw": -80,
+              "pitch": -10,
+              "text": "Egerton Park"
+            },
+            {
+              "yaw": -150,
+              "pitch": -30,
+              "text": "Beach"
+            },
+            {
+              "yaw": 50,
+              "pitch": -10,
+              "text": "Residential streets"
+            }
+          ]
+        },
+        {
+          "id": "aerial-town",
+          "title": "Drone: over the Old Town",
+          "panorama": "/tour-assets/panos/aerial-town.jpg",
+          "credit": "aerial-town",
+          "yaw": 0,
+          "pitch": -15,
+          "hotSpots": [
+            {
+              "to": "aerial-seafront",
+              "yaw": 30,
+              "pitch": -2,
+              "text": "Fly to the seafront"
+            },
+            {
+              "to": "gardens",
+              "yaw": 110,
+              "pitch": -30,
+              "text": "Manor Gardens"
+            },
+            {
+              "to": "town-square",
+              "yaw": 70,
+              "pitch": -6,
+              "text": "Town centre"
+            },
+            {
+              "yaw": -120,
+              "pitch": -10,
+              "text": "Residential streets"
+            }
+          ]
+        },
+        {
+          "id": "seafront",
+          "title": "Seafront promenade",
+          "panorama": "/tour-assets/panos/seafront.jpg",
+          "credit": "seafront",
+          "yaw": -120,
+          "pitch": 0,
+          "hotSpots": [
+            {
+              "to": "aerial-seafront",
+              "yaw": 60,
+              "pitch": 40,
+              "text": "Drone view"
+            },
+            {
+              "to": "park",
+              "yaw": -150,
+              "pitch": -2,
+              "text": "Egerton Park"
+            },
+            {
+              "to": "town-square",
+              "yaw": 130,
+              "pitch": -2,
+              "text": "Town Hall Square"
+            },
+            {
+              "yaw": -175,
+              "pitch": 10,
+              "text": "Clock tower"
+            },
+            {
+              "yaw": -40,
+              "pitch": -8,
+              "text": "Beach"
+            }
+          ]
+        },
+        {
+          "id": "town-square",
+          "title": "Town Hall Square",
+          "panorama": "/tour-assets/panos/town-square.jpg",
+          "credit": "town-square",
+          "yaw": -90,
+          "pitch": 0,
+          "hotSpots": [
+            {
+              "to": "aerial-town",
+              "yaw": 40,
+              "pitch": 40,
+              "text": "Drone view"
+            },
+            {
+              "to": "seafront",
+              "yaw": 170,
+              "pitch": -2,
+              "text": "Seafront"
+            },
+            {
+              "to": "gardens",
+              "yaw": -120,
+              "pitch": -2,
+              "text": "Manor Gardens"
+            }
+          ]
+        },
+        {
+          "id": "park",
+          "title": "Egerton Park",
+          "panorama": "/tour-assets/panos/park.jpg",
+          "credit": "park",
+          "yaw": 0,
+          "pitch": 0,
+          "hotSpots": [
+            {
+              "to": "aerial-seafront",
+              "yaw": 0,
+              "pitch": 45,
+              "text": "Drone view"
+            },
+            {
+              "to": "seafront",
+              "yaw": -140,
+              "pitch": -2,
+              "text": "Seafront"
+            },
+            {
+              "to": "town-square",
+              "yaw": 30,
+              "pitch": -2,
+              "text": "Town centre"
+            },
+            {
+              "yaw": -165,
+              "pitch": -20,
+              "text": "Stream"
+            }
+          ]
+        },
+        {
+          "id": "gardens",
+          "title": "Manor Gardens",
+          "panorama": "/tour-assets/panos/gardens.jpg",
+          "credit": "gardens",
+          "yaw": 0,
+          "pitch": 0,
+          "hotSpots": [
+            {
+              "to": "aerial-town",
+              "yaw": 0,
+              "pitch": 45,
+              "text": "Drone view"
+            },
+            {
+              "to": "town-square",
+              "yaw": 100,
+              "pitch": -2,
+              "text": "Town centre"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "offices",
       "title": "Offices and meeting rooms",
       "summary": "A reception, a private office and two rooms for meetings and workshops.",
