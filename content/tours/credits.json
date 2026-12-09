@@ -152,5 +152,47 @@
     "license": "CC0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Yoga_room_-_Panorama_(Sergej_Majboroda_via_Poly_Haven).jpg"
+  },
+  "aerial-seafront": {
+    "title": "East Parade, Bexhill (360 aerial panorama)",
+    "author": "Alexis Markwick",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:East_Parade,_Bexhill_(360_aerial_panorama).jpg"
+  },
+  "aerial-town": {
+    "title": "Old Town, Bexhill (360 aerial panorama)",
+    "author": "Alexis Markwick",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Town,_Bexhill_(360_aerial_panorama).jpg"
+  },
+  "seafront": {
+    "title": "West Parade, Bexhill (360 panorama)",
+    "author": "Alexis Markwick",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:West_Parade,_Bexhill_(360_panorama).jpg"
+  },
+  "town-square": {
+    "title": "Lane's Garden, Town Hall Square, Bexhill (360 panorama)",
+    "author": "Alexis Markwick",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Lane%27s_Garden,_Town_Hall_Square,_Bexhill_(360_panorama).jpg"
+  },
+  "park": {
+    "title": "Egerton Park bridge, Bexhill (360 panorama)",
+    "author": "Alexis Markwick",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Egerton_Park_bridge,_Bexhill_(360_panorama).jpg"
+  },
+  "gardens": {
+    "title": "Lawns, Manor Gardens, Bexhill (360 panorama)",
+    "author": "Alexis Markwick",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Lawns,_Manor_Gardens,_Bexhill_(360_panorama).jpg"
   }
 }
